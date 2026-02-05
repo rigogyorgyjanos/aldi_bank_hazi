@@ -1,0 +1,59 @@
+.container {
+    overflow-x: auto;
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.table th {
+    background-color: #002c5c;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.table tr:hover {
+    background-color: #f8f9fa;
+}
+
+.typeBadge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.normal {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+
+.savings {
+    background-color: #e8f5e9;
+    color: #388e3c;
+}
+
+.amount {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.negative {
+    color: #d32f2f;
+}
+
+.positive {
+    color: #2e7d32;
+}
